@@ -53,6 +53,7 @@ nav:
   - MonoFab: MonoFab.md
   - Multisim: Multisim.md
   - Altium: Altium.md
+  - Soldadura: Soldadura.md
 
 markdown_extensions:
   - pymdownx.highlight:
