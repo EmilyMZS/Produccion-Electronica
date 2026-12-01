@@ -9,7 +9,7 @@ Una vez desarrollada y cortada la placa, se necesitarán los siguientes material
 4. Esponja húmeda / Lana metálica
 5. Pinzas
 6. Multímetro, para verificar continuidad
-7. Malla de cobre para desoldar
+7. Malla de cobre para desoldar / Succión de estaño
 
 ## Pasos para soldar:
 Una vez que tengamos listos los materiales, encenderemos el cautín (debe estar en su base) y esperaremos unos minutos a que alcance la temperatura adecuada (300 °C – 350 °C). Limpia los componentes que vas a soldar (por ejemplo, las patas de un resistor o el cable de cobre) y aplica una pequeña cantidad de flux o grasa para soldar en las uniones, ya que esto mejora la adherencia del estaño. Toca con la punta del cautín la superficie metálica o el cable durante 1 o 2 segundos, aplica un poco de estaño hasta cubrirlo con una fina capa brillante, retira el cautín y deja enfriar.
@@ -18,7 +18,7 @@ Después, sujeta los componentes en su posición (por ejemplo, el cable sobre la
 
 Una vez terminada la soldadura, limpia bien la punta del cautín con la esponja húmedao lana metálica para retirar residuos y evitar dañarlo. Ahora ya puedes cortar los sobrantes de alambre con pinzas de corte. Asegúrate de que no haya demasiado flux y, en caso de que sí, límpialo con alcohol isopropílico y un cepillo.
 
-Por último, verifica que la soldadura sea uniforme y sin grietas. Si es un circuito, utiliza un multímetro para comprobar la continuidad eléctrica. Si hay falsos contactos o uniones débiles, repite el proceso calentando y aplicando un poco más de estaño. Si no queda bien, puedes desoldar la parte defectuosa con ayuda de la malla de cobre.
+Por último, verifica que la soldadura sea uniforme y sin grietas. Si es un circuito, utiliza un multímetro para comprobar la continuidad eléctrica. Si hay falsos contactos o uniones débiles, repite el proceso calentando y aplicando un poco más de estaño. Si no queda bien, puedes desoldar la parte defectuosa con ayuda de la malla de cobre o succión de estaño.
 
 ## Técnicas de soldadura
 
@@ -93,6 +93,8 @@ Procedimiento:
 Para corregir errores, retirar componentes dañados o limpiar exceso de estaño:
 
 - Malla desoldadora (Solder Wick): Se coloca la trenza de cobre impregnada en flux sobre el exceso de estaño y se presiona con el cautín. Por capilaridad, el estaño líquido sube hacia la malla.
+
+- Succión de estaño: Se calienta la unión con el cautín hasta fundir el estaño y se aspira con el desoldador para liberar el componente sin dañar la placa. Permite corregir errores y reutilizar piezas.
   
 - Extractor por vacío (Solder Sucker): Se funde la unión THT con el cautín y se acciona el émbolo de succión inmediatamente para limpiar el orificio pasante.
   
