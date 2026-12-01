@@ -54,6 +54,7 @@ nav:
   - Multisim: Multisim.md
   - Altium: Altium.md
   - Soldadura: Soldadura.md
+  - Placa Navideña: Placa Navideña.md
 
 markdown_extensions:
   - pymdownx.highlight:
