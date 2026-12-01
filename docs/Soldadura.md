@@ -13,8 +13,7 @@ Una vez desarrollada y cortada la placa, se necesitarán los siguientes material
 ![grasa](recursos/archivos/Pasta.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 4. Esponja húmeda / Lana metálica
-![esponja](recursos/archivos/EsponjaSoldar.jpg){ width="300" style="display: block; margin: 0 auto;" }
-![lana](recursos/archivos/MallaMetalica.jpg){ width="300" style="display: block; margin: 0 auto;" }
+![esponja](recursos/archivos/EsponjaSoldar.jpg){ width="300" style="display: block; margin: 0 auto;" } ![lana](recursos/archivos/MallaMetalica.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 6. Pinzas
 ![pinzas](recursos/archivos/PinzasSMD.jpg){ width="300" style="display: block; margin: 0 auto;" }
@@ -42,6 +41,7 @@ Por último, verifica que la soldadura sea uniforme y sin grietas. Si es un circ
 Es la técnica estándar para componentes con pines pasantes (resistencias axiales, headers, capacitores electrolíticos).
 
 Procedimiento paso a paso:
+
 - Inserción: Coloca el componente en la PCB y dobla ligeramente sus pines por la cara inferior para evitar que se caiga.
   
 - Calentamiento simultáneo: Apoya la punta del cautín (preferiblemente tipo cincel) de manera que toque al mismo tiempo el pad de cobre y el pin del componente durante 1 a 2 segundos.
