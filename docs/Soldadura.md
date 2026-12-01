@@ -26,15 +26,6 @@ Una vez desarrollada y cortada la placa, se necesitarán los siguientes material
 ![succion](recursos/archivos/SuccionEstano.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 
-## Pasos para soldar:
-Una vez que tengamos listos los materiales, encenderemos el cautín (debe estar en su base) y esperaremos unos minutos a que alcance la temperatura adecuada (300 °C – 350 °C). Limpia los componentes que vas a soldar (por ejemplo, las patas de un resistor o el cable de cobre) y aplica una pequeña cantidad de flux o grasa para soldar en las uniones, ya que esto mejora la adherencia del estaño. Toca con la punta del cautín la superficie metálica o el cable durante 1 o 2 segundos, aplica un poco de estaño hasta cubrirlo con una fina capa brillante, retira el cautín y deja enfriar.
-
-Después, sujeta los componentes en su posición (por ejemplo, el cable sobre la terminal). Si te ayuda, puedes fijar la placa para manipular mejor los componentes. Calienta la unión con el cautín durante 1 o 2 segundos, sin aplicar estaño todavía, y luego aplica el estaño en la zona calentada (no directamente sobre la punta del cautín). Deja que el estaño se funda y cubra completamente la unión. Retira el cautín y deja enfriar sin mover las piezas durante unos segundos. Si la unión queda opaca o con burbujas, puede haber una "soldadura fría", que no conduce bien.
-
-Una vez terminada la soldadura, limpia bien la punta del cautín con la esponja húmedao lana metálica para retirar residuos y evitar dañarlo. Ahora ya puedes cortar los sobrantes de alambre con pinzas de corte. Asegúrate de que no haya demasiado flux y, en caso de que sí, límpialo con alcohol isopropílico y un cepillo.
-
-Por último, verifica que la soldadura sea uniforme y sin grietas. Si es un circuito, utiliza un multímetro para comprobar la continuidad eléctrica. Si hay falsos contactos o uniones débiles, repite el proceso calentando y aplicando un poco más de estaño. Si no queda bien, puedes desoldar la parte defectuosa con ayuda de la malla de cobre o succión de estaño.
-
 ## Técnicas de soldadura
 
 ### Soldadura con Cautín: Componentes Through-Hole (THT)
@@ -43,16 +34,19 @@ Es la técnica estándar para componentes con pines pasantes (resistencias axial
 Procedimiento paso a paso:
 
 - Inserción: Coloca el componente en la PCB y dobla ligeramente sus pines por la cara inferior para evitar que se caiga.
+![ThroughHole](recursos/archivos/ThroughHole.jpg){ width="300" style="display: block; margin: 0 auto;" }
   
 - Calentamiento simultáneo: Apoya la punta del cautín (preferiblemente tipo cincel) de manera que toque al mismo tiempo el pad de cobre y el pin del componente durante 1 a 2 segundos.
 
 - Aporte de estaño: Acerca el hilo de soldadura al lado opuesto de donde está el cautín (sobre la unión caliente, nunca directamente sobre la punta del cautín).
+![soldering1](recursos/archivos/SolderingProcess.jpg){ width="300" style="display: block; margin: 0 auto;" }
   
 - Retirada: Cuando el estaño fluya y rodee todo el pin formando un menisco cóncavo (forma de pequeño volcán), retira primero el estaño y medio segundo después el cautín.
 
 - Corte: Corta el exceso de terminal con pinzas de corte al ras, sin dañar la unión.
   
 - Criterio de calidad: Una buena unión debe verse brillante, lisa y con forma cóncava. Si parece una bola opaca o grumosa, es una soldadura fría.
+![aftersolding](recursos/archivos/AfterSoldering.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
   
 ### Soldadura SMD con Cautín (Montaje Superficial)
