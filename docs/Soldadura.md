@@ -34,36 +34,39 @@ Es la técnica estándar para componentes con pines pasantes (resistencias axial
 Procedimiento paso a paso:
 
 - Inserción: Coloca el componente en la PCB y dobla ligeramente sus pines por la cara inferior para evitar que se caiga.
-![ThroughHole](recursos/archivos/ThroughHole.jpg){ width="300" style="display: block; margin: 0 auto;" }
+![ThroughHole](recursos/archivos/ThroughHole.jpg){ width="500" style="display: block; margin: 0 auto;" }
   
 - Calentamiento simultáneo: Apoya la punta del cautín (preferiblemente tipo cincel) de manera que toque al mismo tiempo el pad de cobre y el pin del componente durante 1 a 2 segundos.
 
 - Aporte de estaño: Acerca el hilo de soldadura al lado opuesto de donde está el cautín (sobre la unión caliente, nunca directamente sobre la punta del cautín).
-![soldering1](recursos/archivos/SolderingProcess.jpg){ width="300" style="display: block; margin: 0 auto;" }
+![soldering1](recursos/archivos/SolderingProcess.jpg){ width="500" style="display: block; margin: 0 auto;" }
   
 - Retirada: Cuando el estaño fluya y rodee todo el pin formando un menisco cóncavo (forma de pequeño volcán), retira primero el estaño y medio segundo después el cautín.
 
 - Corte: Corta el exceso de terminal con pinzas de corte al ras, sin dañar la unión.
   
 - Criterio de calidad: Una buena unión debe verse brillante, lisa y con forma cóncava. Si parece una bola opaca o grumosa, es una soldadura fría.
-![aftersolding](recursos/archivos/AfterSoldering.jpg){ width="300" style="display: block; margin: 0 auto;" }
+![aftersolding](recursos/archivos/AfterSoldering.jpg){ width="500" style="display: block; margin: 0 auto;" }
 
   
 ### Soldadura SMD con Cautín (Montaje Superficial)
 
-Para componentes sin pines pasantes (encapsulados 1206, 0805, 0603, SOIC, QFP).
+![ComponentesSMD](recursos/archivos/ComponentesSMD.jpg){ width="500" style="display: block; margin: 0 auto;" }
 
-- Técnica de "Fijación por un Pad" (Componentes de 2 terminales)
+Para componentes sin pines pasantes (encapsulados 1206, 0805, 0603, SOIC, QFP). Técnica de "Fijación por un Pad" (Componentes de 2 terminales)
   
 - Pre-estañado: Aplica una pequeña cantidad de flux y estaño en uno solo de los pads de la PCB.
+![PreSMD](recursos/archivos/StepSolderingSMD.jpg){ width="500" style="display: block; margin: 0 auto;" }
   
 - Posicionamiento: Con unas pinzas antiestáticas (tweezers), sujeta el componente y acércalo al pad estañado.
+![PinzasSMD](recursos/archivos/HoldingPinzasSMD.jpg){ width="500" style="display: block; margin: 0 auto;" }
   
 - Fijación: Funde el estaño del pad con el cautín mientras deslizas el componente a su posición exacta. Retira el cautín y mantén firme el componente 1 segundo hasta que solidifique.
   
 - Soldadura del segundo extremo: Suelda el pad opuesto aplicando calor y estaño normalmente.
   
 - Repaso: Opcionalmente, vuelve al primer pad con un poco de flux para asegurar un acabado uniforme.
+![aftersoldingSMD](recursos/archivos/SMDsoldering.jpg){ width="500" style="display: block; margin: 0 auto;" }
   
 
 ### Técnica de Arrastre (Drag Soldering) (Circuitos integrados SOIC / QFP)
