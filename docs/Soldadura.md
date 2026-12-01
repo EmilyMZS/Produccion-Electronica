@@ -117,6 +117,6 @@ Para corregir errores, retirar componentes dañados o limpiar exceso de estaño:
 
 - Succión de estaño: Se calienta la unión con el cautín hasta fundir el estaño y se aspira con el desoldador para liberar el componente sin dañar la placa. Permite corregir errores y reutilizar piezas.
 
-![Succionador](recursos/archivos/SuccionadorDesoldarProceso.jpg){ width="500" style="display: block; margin: 0 auto;" }
+![Succionador](recursos/archivos/SuccionarDesoldarProceso.jpg){ width="500" style="display: block; margin: 0 auto;" }
   
 - Aleación de bajo punto de fusión (ej. ChipQuik): Se mezcla con la soldadura original de un integrado SMD; reduce la temperatura de fusión por debajo de los 100 °C y mantiene el metal líquido por varios segundos, permitiendo retirar chips complejos sin levantar pistas de cobre.
