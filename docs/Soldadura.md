@@ -4,27 +4,27 @@
 Una vez desarrollada y cortada la placa, se necesitarán los siguientes materiales antes de comenzar a soldar:
 
 1. Cautín con base o soporte para evitar quemaduras (30 a 60 W)
-![Cautin](recursos/archivos/CautinBase.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![Cautin](recursos/archivos/CautinBase.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 2. Estaño
-![estano](recursos/archivos/Estano.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![estano](recursos/archivos/Estano.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 3. Pasta o grasa para soldar (flux)
-![grasa](recursos/archivos/Pasta.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![grasa](recursos/archivos/Pasta.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 4. Esponja húmeda / Lana metálica
-![esponja](recursos/archivos/EsponjaSoldar.jpg){ width="600" style="display: block; margin: 0 auto;" }
-![lana](recursos/archivos/MallaMetalica.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![esponja](recursos/archivos/EsponjaSoldar.jpg){ width="300" style="display: block; margin: 0 auto;" }
+![lana](recursos/archivos/MallaMetalica.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 6. Pinzas
-![pinzas](recursos/archivos/PinzasSMD.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![pinzas](recursos/archivos/PinzasSMD.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 7. Multímetro, para verificar continuidad
-![multimetro](recursos/archivos/Multimetro.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![multimetro](recursos/archivos/Multimetro.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 8. Malla de cobre para desoldar / Succión de estaño
-![malla](recursos/archivos/MallaCobreDesoldar.jpg){ width="600" style="display: block; margin: 0 auto;" }
-![succion](recursos/archivos/SuccionEstano.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![malla](recursos/archivos/MallaCobreDesoldar.jpg){ width="300" style="display: block; margin: 0 auto;" }
+![succion](recursos/archivos/SuccionEstano.jpg){ width="300" style="display: block; margin: 0 auto;" }
 
 
 ## Pasos para soldar:
