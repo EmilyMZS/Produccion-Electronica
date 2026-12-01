@@ -4,12 +4,28 @@
 Una vez desarrollada y cortada la placa, se necesitarán los siguientes materiales antes de comenzar a soldar:
 
 1. Cautín con base o soporte para evitar quemaduras (30 a 60 W)
+![Cautin](recursos/archivos/CautinBase.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
 2. Estaño
+![estano](recursos/archivos/Estano.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
 3. Pasta o grasa para soldar (flux)
+![grasa](recursos/archivos/Pasta.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
 4. Esponja húmeda / Lana metálica
-5. Pinzas
-6. Multímetro, para verificar continuidad
-7. Malla de cobre para desoldar / Succión de estaño
+![esponja](recursos/archivos/EsponjaSoldar.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![lana](recursos/archivos/MallaMetalica.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
+6. Pinzas
+![pinzas](recursos/archivos/PinzasSMD.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
+7. Multímetro, para verificar continuidad
+![multimetro](recursos/archivos/Multimetro.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
+8. Malla de cobre para desoldar / Succión de estaño
+![malla](recursos/archivos/MallaCobreDesoldar.jpg){ width="600" style="display: block; margin: 0 auto;" }
+![succion](recursos/archivos/SuccionEstano.jpg){ width="600" style="display: block; margin: 0 auto;" }
+
 
 ## Pasos para soldar:
 Una vez que tengamos listos los materiales, encenderemos el cautín (debe estar en su base) y esperaremos unos minutos a que alcance la temperatura adecuada (300 °C – 350 °C). Limpia los componentes que vas a soldar (por ejemplo, las patas de un resistor o el cable de cobre) y aplica una pequeña cantidad de flux o grasa para soldar en las uniones, ya que esto mejora la adherencia del estaño. Toca con la punta del cautín la superficie metálica o el cable durante 1 o 2 segundos, aplica un poco de estaño hasta cubrirlo con una fina capa brillante, retira el cautín y deja enfriar.
