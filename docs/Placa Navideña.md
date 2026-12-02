@@ -34,9 +34,9 @@ Una vez hecho el esquemático, acomodamos todo para que quedara con el contorno 
 
 # Paso 3: MonoFAB y Soldadura
 
-![Muneco4](recursos/archivos/Muneco4.png){ width="1000" style="display: block; margin: 0 auto;" }
-![Muneco3](recursos/archivos/Muneco3.png){ width="1000" style="display: block; margin: 0 auto;" }
-![Muneco2](recursos/archivos/Muneco2.png){ width="1000" style="display: block; margin: 0 auto;" }
+![Muneco4](recursos/archivos/Muneco4.jpg){ width="1000" style="display: block; margin: 0 auto;" }
+![Muneco3](recursos/archivos/Muneco3.jpg){ width="1000" style="display: block; margin: 0 auto;" }
+![Muneco2](recursos/archivos/Muneco2.jpg){ width="1000" style="display: block; margin: 0 auto;" }
 
 En el paso de la monoFab se siguió todo el procedimiento establecido para esa categoría y, para soldar, usamos encapsulado (tamaño) 1206 en todos los componentes.
 
@@ -44,4 +44,4 @@ Desafortunadamente, no pudimos conseguir el portapilas por su baja disponibilida
 
 # Paso 4: Resultados Finales
 
-![Muneco1](recursos/archivos/Muneco1.png){ width="1000" style="display: block; margin: 0 auto;" }
+![Muneco1](recursos/archivos/Muneco1.jpg){ width="1000" style="display: block; margin: 0 auto;" }
