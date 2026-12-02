@@ -28,6 +28,20 @@ La idea del proyecto es que los diodos estén conectados en serie con sus respec
 
 # Paso 2: Editor de Placas
 
+![MunecoPlaca](recursos/archivos/PlacaMuneco.png){ width="1000" style="display: block; margin: 0 auto;" }
+
+Una vez hecho el esquemático, acomodamos todo para que quedara con el contorno temático de Navidad, asegurándonos de cumplir con todas las especificaciones y reglas establecidas para la categoría de KiCad.
+
 # Paso 3: MonoFAB y Soldadura
 
+![Muneco4](recursos/archivos/Muneco4.png){ width="1000" style="display: block; margin: 0 auto;" }
+![Muneco3](recursos/archivos/Muneco3.png){ width="1000" style="display: block; margin: 0 auto;" }
+![Muneco2](recursos/archivos/Muneco2.png){ width="1000" style="display: block; margin: 0 auto;" }
+
+En el paso de la monoFab se siguió todo el procedimiento establecido para esa categoría y, para soldar, usamos encapsulado (tamaño) 1206 en todos los componentes.
+
+Desafortunadamente, no pudimos conseguir el portapilas por su baja disponibilidad en tiendas, por lo que nos vimos obligados a soldar un conector para pila de 9 V y pegarlo en la parte trasera de la placa.
+
 # Paso 4: Resultados Finales
+
+![Muneco1](recursos/archivos/Muneco1.png){ width="1000" style="display: block; margin: 0 auto;" }
