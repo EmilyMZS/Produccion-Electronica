@@ -8,9 +8,9 @@ Desarrollar una placa estilo Game Boy con botones, pantalla y un microcontrolado
 
 En el esquemático, los materiales utilizados fueron:
 
-- 6 botones 
+- 6 botones pulsador táctil 12 × 12 × 7.3 mm (4 pines) con capuchón redondo.
 
-- 1 pantalla LCD St7735 (Pin headers de 8 entradas)
+- 1 pantalla LCD St7735 (8 pines).
 
 - XIAO ESP32S3
 
@@ -18,20 +18,29 @@ El funcionamiento consiste en que, inicialmente, una batería energiza toda la p
 
 # Paso 2: Editor de Placas
 
-![MunecoPlaca](recursos/archivos/PlacaMuneco.png){ width="1000" style="display: block; margin: 0 auto;" }
+![BOYPlacaArriba](recursos/archivos/PlacaBOYarriba.png){ width="1000" style="display: block; margin: 0 auto;" }
+![BOYPlacaAbajo](recursos/archivos/PlacaBOYabajo.png){ width="1000" style="display: block; margin: 0 auto;" }
 
-Una vez hecho el esquemático, acomodamos todo para que quedara con el contorno temático de Navidad, asegurándonos de cumplir con todas las especificaciones y reglas establecidas para la categoría de KiCad.
+Este proyecto fue desarrollado en Altium, ya que utilizamos ambas caras de la placa, y se mandó a fabricar a JLCPCB.
 
-# Paso 3: MonoFAB y Soldadura
+# Paso 3: JLCPCB
 
-![Muneco4](recursos/archivos/Muneco4.jpeg){ width="700" style="display: block; margin: 0 auto;" }
-![Muneco3](recursos/archivos/Muneco3.jpeg){ width="700" style="display: block; margin: 0 auto;" }
-![Muneco2](recursos/archivos/Muneco2.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+# Paso 4: Soldadura
 
-En el paso de la monoFab se siguió todo el procedimiento establecido para esa categoría y, para soldar, usamos encapsulado (tamaño) 1206 en todos los componentes.
+![BOY4](recursos/archivos/BOY4.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![BOY3](recursos/archivos/BOY3.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![BOY2](recursos/archivos/BOY2.jpeg){ width="700" style="display: block; margin: 0 auto;" }
 
-Desafortunadamente, no pudimos conseguir el portapilas por su baja disponibilidad en tiendas, por lo que nos vimos obligados a soldar un conector para pila de 9 V y pegarlo en la parte trasera de la placa.
+Desafortunadamente, no conseguimos baterías para la placa por cuestiones de tiempo y desarrollo del proyecto, por lo que al final se realizó un puente entre el pin ground (GND) de la pantalla y uno de los botones. De este modo, se cerró el circuito para que toda la placa funcione mientras el microcontrolador XIAO esté conectado a una computadora o a una power bank.
 
-# Paso 4: Resultados Finales
+# Paso 5: Modelaje 3D
 
-![Muneco1](recursos/archivos/Muneco1.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carcasa de la Game Boy, en la cual se tuvieron en cuenta la posición de los botones, la pantalla y la altura necesaria para que todos los componentes cupieran dentro, además de un orificio para el cable que va conectado al microcontrolador XIAO.
+
+![CajaBOY1](recursos/archivos/CajaBOY1.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![CajaBOY2](recursos/archivos/CajaBOY2.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![CajaBOY3](recursos/archivos/CajaBOY3.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+
+# Paso 6: Resultados Finales
+
+![BOY1](recursos/archivos/BOY1.jpeg){ width="700" style="display: block; margin: 0 auto;" }
