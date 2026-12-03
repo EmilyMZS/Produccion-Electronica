@@ -37,9 +37,9 @@ Desafortunadamente, no conseguimos baterías para la placa por cuestiones de tie
 
 Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carcasa de la Game Boy, en la cual se tuvieron en cuenta la posición de los botones, la pantalla y la altura necesaria para que todos los componentes cupieran dentro, además de un orificio para el cable que va conectado al microcontrolador XIAO.
 
-![CajaBOY1](recursos/archivos/CajaBOY1.jpeg){ width="700" style="display: block; margin: 0 auto;" }
-![CajaBOY2](recursos/archivos/CajaBOY2.jpeg){ width="700" style="display: block; margin: 0 auto;" }
-![CajaBOY3](recursos/archivos/CajaBOY3.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![CajaBOY1](recursos/archivos/CajaBOY1.png){ width="700" style="display: block; margin: 0 auto;" }
+![CajaBOY2](recursos/archivos/CajaBOY2.png){ width="700" style="display: block; margin: 0 auto;" }
+![CajaBOY3](recursos/archivos/CajaBOY3.png){ width="700" style="display: block; margin: 0 auto;" }
 
 # Paso 6: Resultados Finales
 
