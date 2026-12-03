@@ -4,7 +4,7 @@ Desarrollar una placa estilo Game Boy con botones, pantalla y un microcontrolado
 
 # Paso 1: Esquematico
 
-![BOYEsquematico](recursos/archivos/EsquematicoBOY.png){ width="1000" style="display: block; margin: 0 auto;" }
+![BOYEsquematico](recursos/archivos/EsquematicoBOY.jpeg){ width="1000" style="display: block; margin: 0 auto;" }
 
 En el esquemático, los materiales utilizados fueron:
 
@@ -18,12 +18,14 @@ El funcionamiento consiste en que, inicialmente, una batería energiza toda la p
 
 # Paso 2: Editor de Placas
 
-![BOYPlacaArriba](recursos/archivos/PlacaBOYarriba.png){ width="1000" style="display: block; margin: 0 auto;" }
-![BOYPlacaAbajo](recursos/archivos/PlacaBOYabajo.png){ width="1000" style="display: block; margin: 0 auto;" }
+![BOYPlacaArriba](recursos/archivos/PlacaBOYarriba.jpeg){ width="1000" style="display: block; margin: 0 auto;" }
+![BOYPlacaAbajo](recursos/archivos/PlacaBOYabajo.jpeg){ width="1000" style="display: block; margin: 0 auto;" }
 
 Este proyecto fue desarrollado en Altium, ya que utilizamos ambas caras de la placa, y se mandó a fabricar a JLCPCB.
 
 # Paso 3: JLCPCB
+
+![BOYJLC](recursos/archivos/BOYJLC.jpeg){ width="1000" style="display: block; margin: 0 auto;" }
 
 # Paso 4: Soldadura
 
