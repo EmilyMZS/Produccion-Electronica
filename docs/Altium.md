@@ -111,7 +111,7 @@ Tanto Altium como KiCad permiten cambiar entre capas, lo cual resulta muy útil 
 ![Capas](recursos/archivos/DefinirBorde.png){ width="1000" style="display: block; margin: 0 auto;" }
 ![Capas](recursos/archivos/PCBVista.png){ width="1000" style="display: block; margin: 0 auto;" }
 
-Cuando ya todo esta conectado, se pueden genarar los contornos. Para esto, se debe de mover a la capa de Mechanical, y contornear con la herramienta de Lines o Poligonos
+Cuando todo ya está conectado, se pueden generar los contornos. Para esto, se debe cambiar a la capa Mechanical y trazar el contorno con la herramienta Line o con polígonos. Gracias a esto, al presionar la tecla 3 se puede cambiar de la vista 2D a la 3D.
 
 ![CapasTierra1](recursos/archivos/CapadeTierra1.png){ width="1000" style="display: block; margin: 0 auto;" }
 ![CapasTierra2](recursos/archivos/CapadeTierra2.png){ width="1000" style="display: block; margin: 0 auto;" }
