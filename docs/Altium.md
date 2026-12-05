@@ -50,9 +50,20 @@ Las primeras herramientas con las que nos cruzamos son las flotantes sobre el es
 
 Posteriormente, arriba de esas están el resto de las herramientas, las cuales se pueden desbloquear al hacer clic derecho sobre la barra y seleccionar el paquete de herramientas necesario de acuerdo con el proyecto.
 
-![ConexionesEsquematico](recursos/archivos/PonerConecciones.png){ width="800" style="display: block; margin: 0 auto;" }
+![ConexionesEsquematico](recursos/archivos/TitulosAltium.png){ width="800" style="display: block; margin: 0 auto;" }
 
 Una vez que todos los componentes están conectados, este programa no requiere simular errores: se puede crear directamente un documento de PCB y transferir a él los componentes del esquemático.
+
+### Cambiar el título a componentes
+
+![Nombres](recursos/archivos/AnnotationsAltium.png){ width="800" style="display: block; margin: 0 auto;" }
+![Nombres1](recursos/archivos/D1.png){ width="800" style="display: block; margin: 0 auto;" }
+
+También se puede cambiar el nombre de los componentes para que no queden con un signo de interrogación (por ejemplo, R?). Esto se logra entrando al menú Tools > Annotation > Force Annotate All, de esta forma se les asigna un número a los componentes para distinguirlos entre sí.
+
+![Nombres2](recursos/archivos/DobleClick.png){ width="800" style="display: block; margin: 0 auto;" }
+
+O también se puede hacer dando doble clic sobre la etiqueta del componente y cambiándola en donde dice "Value".
 
 ### Pasar Esquemático a PCB
 
