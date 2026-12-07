@@ -7,11 +7,15 @@ El software simulador de circuitos Multisim™ integra la simulación SPICE con 
 ![MultisimInicio](recursos/archivos/MultisimInicio.png){ width="1000" style="display: block; margin: 0 auto;" }
 En la imagen se muestra el área de trabajo de Multisim, donde se encuentran las herramientas principales en la parte superior. En el recuadro verde están la barra de formato y el menú File, que sirven para abrir, guardar y configurar el diseño. En el recuadro azul se encuentran las herramientas para insertar componentes, desde las cuales se eligen los elementos que formarán el circuito. Finalmente, en el recuadro rojo están las herramientas de simulación, que permiten ejecutar el circuito y comprobar su funcionamiento antes de armarlo físicamente.
 
+### Insertar Ground y Voltaje
+
 ![Fuentes y GND](recursos/archivos/MSfuentesygnd.png){ width="1000" style="display: block; margin: 0 auto;" }
 En el recuadro rojo se puede ver la herramienta para insertar fuentes de voltaje y tierra, necesarias para alimentar el circuito y tener un punto de referencia.
 
 ![GND2](recursos/archivos/MSpantallaGND.png){ width="1000" style="display: block; margin: 0 auto;" }
 Aquí se observa la ventana adicional que se abre al seleccionar esta herramienta, en la cual se puede elegir el componente que se desea colocar y agregarlo al área de trabajo.
+
+### Insertar Componentes
 
 ![Componentes1](recursos/archivos/MScomponentes.png){ width="1000" style="display: block; margin: 0 auto;" }
 En el recuadro azul se puede ver la herramienta para insertar componentes básicos, como resistencias, capacitores e inductores.
@@ -21,6 +25,8 @@ Aquí se observa la ventana adicional que se abre al seleccionar esta herramient
 
 ![MultisimEsquematico](recursos/archivos/MultisimEsquematico.png){ width="1000" style="display: block; margin: 0 auto;" }
 Se realizó un circuito para probar las herramientas de simulación que se muestran a continuación.
+
+### Simulaciones
 
 ![Simulations1](recursos/archivos/MSrunsimulations.png){ width="1000" style="display: block; margin: 0 auto;" }
 Para realizar la simulación, se inicia el circuito con el símbolo de "play" y se pausa con el símbolo de pausa. Por otro lado, el botón "Interactive" abre una ventana para simular el circuito con distintos criterios.
