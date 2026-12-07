@@ -46,4 +46,7 @@ Desafortunadamente, no pudimos conseguir el portapilas por su baja disponibilida
 
 ![Muneco1](recursos/archivos/Muneco1.jpeg){ width="700" style="display: block; margin: 0 auto;" }
 
-[![Ver video 1](https://img.youtube.com/vi/RE54EbsZxCQ/hqdefault.jpg)](https://youtube.com/shorts/RE54EbsZxCQ)
+<iframe width="315" height="560"
+  src="https://www.youtube.com/embed/RE54EbsZxCQ"
+  title="Muneco 1"
+  allowfullscreen></iframe>
