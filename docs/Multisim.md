@@ -4,13 +4,9 @@ El software simulador de circuitos Multisim™ integra la simulación SPICE con 
 
 ## Introducción a Multisim
 
-
-
-## Herramientas Laterales
-
-![Vertical1](recursos/archivos/LateralTodoMulti.png){ width="600" style="display: block; margin: 0 auto;" }
-
-La barra lateral reúne diversas herramientas que permiten profundizar en el análisis del circuito. Entre ellas se encuentran instrumentos virtuales como el osciloscopio y el multímetro, además de otros aparatos de medición y análisis. Gracias a ellos es posible observar con detalle el comportamiento de las señales, comprobar voltajes y corrientes, y validar que el circuito funcione como se espera antes de pasar a la etapa de construcción.
+![MultisimInicio](recursos/archivos/MultisimInicio.png){ width="600" style="display: block; margin: 0 auto;" }
+![MultisimEsquematico](recursos/archivos/MultisimEsquematico.png){ width="600" style="display: block; margin: 0 auto;" }
+![MultisimSimulador](recursos/archivos/MultisimSimulador.png){ width="600" style="display: block; margin: 0 auto;" }
 
 ## Componentes Personalizados
 
