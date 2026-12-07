@@ -38,6 +38,7 @@ Dentro de JLCPCB, mandamos la placa a fabricar junto con otros compañeros de nu
 ![BOY4](recursos/archivos/BOY4.png){ width="700" style="display: block; margin: 0 auto;" }
 ![BOY3](recursos/archivos/BOY3.png){ width="700" style="display: block; margin: 0 auto;" }
 ![BOY2](recursos/archivos/BOY2.png){ width="700" style="display: block; margin: 0 auto;" }
+![BOY1](recursos/archivos/BOY1.png){ width="700" style="display: block; margin: 0 auto;" }
 
 Desafortunadamente, no conseguimos baterías para la placa por cuestiones de tiempo y desarrollo del proyecto, por lo que al final se realizó un puente entre el pin ground (GND) de la pantalla y uno de los botones. De este modo, se cerró el circuito para que toda la placa funcione mientras el microcontrolador XIAO esté conectado a una computadora o a una power bank. Por esto mismo, no se utilizo al final el switch con el cual se iba a encender o apagar.
 
@@ -50,5 +51,3 @@ Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carca
 ![CajaBOY3](recursos/archivos/CajaBOY3.png){ width="700" style="display: block; margin: 0 auto;" }
 
 # Paso 6: Resultados Finales
-
-![BOY1](recursos/archivos/BOY1.png){ width="700" style="display: block; margin: 0 auto;" }
