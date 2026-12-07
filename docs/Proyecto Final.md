@@ -57,9 +57,7 @@ Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carca
     src="https://www.youtube.com/embed/k0vlfVr6Yx0"
     title="Placa 1"
     allowfullscreen></iframe>
-</div>
-
-<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+  
   <iframe width="315" height="560"
     src="https://www.youtube.com/embed/UHAip0guSsw"
     title="Placa 2"
