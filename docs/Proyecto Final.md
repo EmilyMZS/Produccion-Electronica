@@ -52,6 +52,9 @@ Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carca
 
 # Paso 6: Resultados Finales
 
+![FInal1](recursos/archivos/FantasmaFinal1.png){ width="700" style="display: block; margin: 0 auto;" }
+![Final2](recursos/archivos/FantasmaFinal2.png){ width="700" style="display: block; margin: 0 auto;" }
+
 <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
   <iframe width="315" height="560"
     src="https://www.youtube.com/embed/k0vlfVr6Yx0"
