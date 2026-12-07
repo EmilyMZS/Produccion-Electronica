@@ -51,3 +51,22 @@ Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carca
 ![CajaBOY3](recursos/archivos/CajaBOY3.png){ width="700" style="display: block; margin: 0 auto;" }
 
 # Paso 6: Resultados Finales
+
+<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+  <iframe width="315" height="560"
+    src="https://www.youtube.com/embed/k0vlfVr6Yx0"
+    title="Placa 1"
+    allowfullscreen></iframe>
+</div>
+
+<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+  <iframe width="315" height="560"
+    src="https://www.youtube.com/embed/UHAip0guSsw"
+    title="Placa 2"
+    allowfullscreen></iframe>
+
+  <iframe width="315" height="560"
+    src="https://www.youtube.com/embed/EP-W_OOtYQE"
+    title="Placa 3"
+    allowfullscreen></iframe>
+</div>
