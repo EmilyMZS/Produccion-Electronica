@@ -14,6 +14,10 @@ En el esquemático, los materiales utilizados fueron:
 
 - XIAO ESP32S3
 
+- 6 resistencias de 510 ohms
+
+- 1 resistencia de 100 ohms
+
 El funcionamiento consiste en que, inicialmente, una batería energiza toda la placa, encendiendo así tanto el microcontrolador XIAO como la pantalla. Una vez encendidos, la XIAO ejecuta el código cargado y la pantalla muestra la interfaz; al mismo tiempo, los botones envian señales al microcontrolador para ejecutar los comandos programados.
 
 # Paso 2: Editor de Placas
@@ -27,13 +31,15 @@ Este proyecto fue desarrollado en Altium, ya que utilizamos ambas caras de la pl
 
 ![BOYJLC](recursos/archivos/BOYJLC.jpeg){ width="1000" style="display: block; margin: 0 auto;" }
 
+Dentro de JLCPCB, mandamos la placa a fabricar junto con otros compañeros de nuestra clase, por lo que tardó aproximadamente 2 semanas en enviarse y se entregaron 5 placas.
+
 # Paso 4: Soldadura
 
-![BOY4](recursos/archivos/BOY4.jpeg){ width="700" style="display: block; margin: 0 auto;" }
-![BOY3](recursos/archivos/BOY3.jpeg){ width="700" style="display: block; margin: 0 auto;" }
-![BOY2](recursos/archivos/BOY2.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![BOY4](recursos/archivos/BOY4.png){ width="700" style="display: block; margin: 0 auto;" }
+![BOY3](recursos/archivos/BOY3.png){ width="700" style="display: block; margin: 0 auto;" }
+![BOY2](recursos/archivos/BOY2.png){ width="700" style="display: block; margin: 0 auto;" }
 
-Desafortunadamente, no conseguimos baterías para la placa por cuestiones de tiempo y desarrollo del proyecto, por lo que al final se realizó un puente entre el pin ground (GND) de la pantalla y uno de los botones. De este modo, se cerró el circuito para que toda la placa funcione mientras el microcontrolador XIAO esté conectado a una computadora o a una power bank.
+Desafortunadamente, no conseguimos baterías para la placa por cuestiones de tiempo y desarrollo del proyecto, por lo que al final se realizó un puente entre el pin ground (GND) de la pantalla y uno de los botones. De este modo, se cerró el circuito para que toda la placa funcione mientras el microcontrolador XIAO esté conectado a una computadora o a una power bank. Por esto mismo, no se utilizo al final el switch con el cual se iba a encender o apagar.
 
 # Paso 5: Modelaje 3D
 
@@ -45,4 +51,4 @@ Una vez que todo estuvo soldado, se empezó a realizar el diseño 3D de la carca
 
 # Paso 6: Resultados Finales
 
-![BOY1](recursos/archivos/BOY1.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![BOY1](recursos/archivos/BOY1.png){ width="700" style="display: block; margin: 0 auto;" }
