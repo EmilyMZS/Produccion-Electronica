@@ -6,7 +6,11 @@ El software simulador de circuitos Multisim™ integra la simulación SPICE con 
 
 ![MultisimInicio](recursos/archivos/MultisimInicio.png){ width="600" style="display: block; margin: 0 auto;" }
 ![MultisimEsquematico](recursos/archivos/MultisimEsquematico.png){ width="600" style="display: block; margin: 0 auto;" }
-![MultisimSimulador](recursos/archivos/MultisimSimulador.png){ width="600" style="display: block; margin: 0 auto;" }
+![Fuentes y GND](recursos/archivos/MSfuentesygnd.png){ width="600" style="display: block; margin: 0 auto;" }
+![GND2](recursos/archivos/MSpantallaGND.png){ width="600" style="display: block; margin: 0 auto;" }
+![Componentes1](recursos/archivos/MScomponentes.png){ width="600" style="display: block; margin: 0 auto;" }
+![Componentes2](recursos/archivos/MSpantallaComponentes.png){ width="600" style="display: block; margin: 0 auto;" }
+![Simulations](recursos/archivos/MSrunsimulations.png){ width="600" style="display: block; margin: 0 auto;" }
 
 ## Componentes Personalizados
 
