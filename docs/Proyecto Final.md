@@ -35,9 +35,9 @@ Dentro de JLCPCB, mandamos la placa a fabricar junto con otros compañeros de nu
 
 # Paso 4: Soldadura
 
-![BOY4](recursos/archivos/BOY4.png){ width="700" style="display: block; margin: 0 auto;" }
-![BOY3](recursos/archivos/BOY3.png){ width="700" style="display: block; margin: 0 auto;" }
-![BOY2](recursos/archivos/BOY2.png){ width="700" style="display: block; margin: 0 auto;" }
+![BOY4](recursos/archivos/BOY4.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![BOY3](recursos/archivos/BOY3.jpeg){ width="700" style="display: block; margin: 0 auto;" }
+![BOY2](recursos/archivos/BOY2.jpeg){ width="700" style="display: block; margin: 0 auto;" }
 ![BOY1](recursos/archivos/BOY1.png){ width="700" style="display: block; margin: 0 auto;" }
 
 Desafortunadamente, no conseguimos baterías para la placa por cuestiones de tiempo y desarrollo del proyecto, por lo que al final se realizó un puente entre el pin ground (GND) de la pantalla y uno de los botones. De este modo, se cerró el circuito para que toda la placa funcione mientras el microcontrolador XIAO esté conectado a una computadora o a una power bank. Por esto mismo, no se utilizo al final el switch con el cual se iba a encender o apagar.
